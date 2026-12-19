@@ -1,0 +1,30 @@
+name: pdf_world
+description: PDF World - offline-first PDF utility suite for Android.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.1.7
+  image_picker: ^1.1.2
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  share_plus: ^10.1.4
+  path_provider: ^2.1.5
+  open_filex: ^4.6.0
+  google_mobile_ads: ^5.3.1
+  shared_preferences: ^2.3.3
+  syncfusion_flutter_pdf: ^27.2.5
+  syncfusion_flutter_pdfviewer: ^27.2.5
+  pdfx: ^2.8.0
+  permission_handler: ^11.3.1
+  google_mlkit_text_recognition: ^0.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
